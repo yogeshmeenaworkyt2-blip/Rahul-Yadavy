@@ -1,0 +1,10 @@
+[
+  {
+    "shot": 1,
+    "narration": "Kya kabhi socha hai ki hawa me udta jahaz hazaaron kilo ka hota hai, phir bhi girta kyun nahi?",
+    "visual": "EXAMPLE: Jahaz sky me, camera slow push-in, question mood lighting",
+    "duration_sec": 4.0,
+    "camera": "slow push-in",
+    "notes": "Sirf format dikhane ke liye example shot-plan. Asli script milne par yahi banega."
+  }
+]

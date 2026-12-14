@@ -1,0 +1,7 @@
+EXAMPLE SCRIPT — is format me apni script bhej dena (ye example hai, video nahi banegi isse).
+Har line = ek narration sentence. Baad me isko shot-plan me toda jayega.
+
+Sentence 1: Kya kabhi socha hai ki hawa me udta jahaz hazaaron kilo ka hota hai, phir bhi girta kyun nahi?
+Sentence 2: Iska jawaab chhupa hai pankh ki shape me, jise kehte hain airfoil.
+Sentence 3: Tez hawa pankh ke upar se zyada tez guzarti hai, aur neeche se dheere.
+Sentence 4: Isi speed ke farak se neeche pressure zyada banta hai, aur jahaz upar uthta hai.
