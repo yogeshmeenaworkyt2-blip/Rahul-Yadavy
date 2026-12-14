@@ -1,0 +1,9 @@
+.venv/
+video_template/output/*
+!video_template/output/.gitkeep
+!video_template/output/logs/
+video_template/output/logs/*
+!video_template/output/logs/.gitkeep
+video_template/frames/*
+!video_template/frames/.gitkeep
+__pycache__/

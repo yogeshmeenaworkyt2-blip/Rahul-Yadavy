@@ -1,0 +1,5 @@
+# System python (venv) — Blender ke andar wala python alag hai (Section 4)
+pillow
+numpy
+requests
+faster-whisper
